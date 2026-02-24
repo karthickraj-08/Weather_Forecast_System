@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>About — WeatherNow</title>
+    <meta name="description"
+        content="Learn about WeatherNow, our mission, key features, and the team behind real-time weather data for any city on Earth." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./css/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/about-style.css" />
+</head>
+
+<body>
+    <div class="content">
+        <!-- Navbar -->
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#hourlyChart">Forecast</a>
+            <a href="#" aria-current="page">About</a>
+        </nav>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <h1>About WeatherNow</h1>
+
+            <div class="aboutmain">
+                <div>
+                    <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs"
+                        type="module"></script>
+                    <dotlottie-player src="https://lottie.host/3312bd84-ca61-4616-ba9f-88b626331bd5/b7kvvtUn90.json"
+                        background="transparent" speed="1" style="width: 260px; height: 260px" loop
+                        autoplay></dotlottie-player>
+                </div>
+                <div class="aboutmainp">
+                    <p>
+                        Welcome to <strong>WeatherNow</strong>, your go-to destination for real-time
+                        weather information. We are passionate about providing you with
+                        the most accurate and up-to-date weather data for any city around
+                        the world.
+                    </p>
+                </div>
+            </div>
+
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to make it easy for you to access essential weather
+                information, whether you're planning your day or traveling to a new
+                location. WeatherNow is designed to keep you informed about the
+                current weather conditions so you can make the right decisions.
+            </p>
+
+            <h2>Key Features</h2>
+            <ul>
+                <li>
+                    <img src="./css/check.svg" alt="" />
+                    Instantly check the weather in any city across the globe.
+                </li>
+                <li>
+                    <img src="./css/check.svg" alt="" />
+                    Get detailed information — temperature, humidity, wind speed, visibility, and more.
+                </li>
+                <li>
+                    <img src="./css/check.svg" alt="" />
+                    View interactive weather forecast charts for the upcoming hours.
+                </li>
+                <li>
+                    <img src="./css/check.svg" alt="" />
+                    Beautifully designed with a premium, atmospheric interface.
+                </li>
+            </ul>
+
+            <h2>Get Started</h2>
+            <p>
+                Head back to the <a href="index.html">home page</a> to search any city
+                and explore real-time weather data, interactive maps, and forecast charts.
+            </p>
+        </section>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>
+                <span class="light-text">WeatherNow — Real-time weather for any city on Earth.</span>
+                <br />
+                © karthick™ <span id="copyrightYear"></span>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener("load", function () {
+            const currentYear = new Date().getFullYear();
+            document.getElementById("copyrightYear").textContent = currentYear;
+        });
+    </script>
+</body>
+
+</html>

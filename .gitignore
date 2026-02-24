@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# API Keys
+js/config.js
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
